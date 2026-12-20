@@ -1,14 +1,24 @@
 # Idea-Driven Long-Term Evolution Meta-Guidance Framework
 
-**English** · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="https://github.com/yiheng8023/meta-guidance/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/yiheng8023/meta-guidance/check.yml?branch=main&amp;label=CI&amp;logo=github" alt="Document checks"></a>
+  <a href="https://github.com/yiheng8023/meta-guidance/commits/main/"><img src="https://img.shields.io/github/last-commit/yiheng8023/meta-guidance?color=blue&amp;label=Last%20commit" alt="Latest commit"></a>
+  <a href="https://github.com/yiheng8023/meta-guidance/stargazers"><img src="https://img.shields.io/github/stars/yiheng8023/meta-guidance?style=flat&amp;logo=github&amp;color=ffaa00" alt="GitHub Stars"></a>
+  <a href="https://github.com/yiheng8023/meta-guidance/network/members"><img src="https://img.shields.io/github/forks/yiheng8023/meta-guidance?style=flat&amp;logo=github&amp;color=grey" alt="GitHub Forks"></a>
+  <a href="guidance/"><img src="https://img.shields.io/badge/Editions-General%20%7C%20AI-586069" alt="General and AI editions"></a>
+  <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/Docs-%E4%B8%AD%E6%96%87%20%7C%20English-3776AB" alt="Chinese and English documentation"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/yiheng8023/meta-guidance?color=green" alt="Apache-2.0 license"></a>
+</p>
 
-[![Document checks](https://github.com/yiheng8023/meta-guidance/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/yiheng8023/meta-guidance/actions/workflows/check.yml)
-[![Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-276749)](LICENSE)
-[![Sponsor](https://img.shields.io/badge/Sponsor-PayPal-145DA0)](https://www.paypal.com/ncp/payment/LNTF8KXGJXMZY)
+<p align="center">
+  <a href="README.zh-CN.md">简体中文</a> | <a href="README.md">English</a>
+</p>
+
+**Keep everyday choices simple. Give consequential decisions more thought.**
 
 How do you know a change helped? A team may finish its part sooner while somebody else spends longer fixing the result.
 
-Meta-Guidance helps people, teams and AI collaborators judge tradeoffs in complex systems and revise decisions in light of outcomes. Keep everyday decisions simple. Give high-impact or hard-to-reverse decisions more scrutiny.
+Meta-Guidance helps people, teams and AI collaborators weigh tradeoffs in complex systems and revise decisions in light of outcomes. The harder a decision is to reverse, the more it pays to agree in advance on what to check.
 
 ## Choose an edition
 
@@ -41,10 +51,52 @@ The AI edition follows the [English original](guidance/ai/meta-guidance.md). Its
 
 The [earlier AI draft](https://github.com/yiheng8023/meta-guidance/blob/036361ff7d1ce88d0ffa7a3806d50347a66b6846/guidance/ai-prompt.en.md) is preserved in the first commit for historical comparison.
 
-## Contribute and support
+## Community
 
-Have a counterexample or a translation that changes a decision? [Open an issue](https://github.com/yiheng8023/meta-guidance/issues/new) or read the [contribution guide](CONTRIBUTING.md). Remove private details before posting.
+[Contributing](CONTRIBUTING.md) · [Issues and suggestions](https://github.com/yiheng8023/meta-guidance/issues) · [Get help](SUPPORT.md)
 
-This project is open source under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+### Contributors
 
-You can support maintenance through [PayPal](https://www.paypal.com/ncp/payment/LNTF8KXGJXMZY), [WeChat Pay](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/docs/assets/sponsoring/wechat-pay.png) or [Alipay](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/docs/assets/sponsoring/alipay.png). Check the recipient before paying. Sponsorship is voluntary and has no bearing on review priority, editorial choices or project decisions.
+Thank you to everyone who shares counterexamples and results, checks translations, reviews changes or helps maintain the project.
+
+<p align="center">
+  <a href="https://github.com/yiheng8023/meta-guidance/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=yiheng8023/meta-guidance" alt="Meta-Guidance contributors">
+  </a>
+</p>
+
+### Star history
+
+<p align="center">
+  <a href="https://www.repostars.dev/?repos=yiheng8023/meta-guidance">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.repostars.dev/api/embed?repo=yiheng8023/meta-guidance&amp;theme=dark">
+      <img src="https://www.repostars.dev/api/embed?repo=yiheng8023/meta-guidance&amp;theme=light" alt="GitHub star history for Meta-Guidance" width="800">
+    </picture>
+  </a>
+</p>
+
+## Voluntary sponsorship and support
+
+Sponsorship is voluntary. It has no bearing on review priority, editorial choices or project decisions and comes with no service commitment.
+
+If Meta-Guidance has been useful to you, you can support maintenance through the repository owner’s [PayPal page](https://www.paypal.com/ncp/payment/LNTF8KXGJXMZY) or the QR codes below.
+
+<table>
+  <tr>
+    <th width="300">WeChat Pay (CNY)</th>
+    <th width="300">Alipay (CNY)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="300"><a href="docs/assets/sponsoring/wechat-pay.png"><img src="docs/assets/sponsoring/wechat-pay.png" alt="WeChat Pay sponsorship QR code" width="260"></a></td>
+    <td align="center" valign="middle" width="300"><a href="docs/assets/sponsoring/alipay.png"><img src="docs/assets/sponsoring/alipay.png" alt="Alipay sponsorship QR code" width="260"></a></td>
+  </tr>
+</table>
+
+Check the recipient before paying. See the [sponsorship guide](SPONSORING.md) for details.
+
+## License and support
+
+[yiheng8023](https://github.com/yiheng8023) maintains this open source project under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution. Verify facts in context and use appropriate professional judgment.
+
+Community support is best effort. [Get help](SUPPORT.md)

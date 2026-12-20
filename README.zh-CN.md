@@ -1,14 +1,24 @@
 # 思路驱动的长期演化元指导体系
 
-**简体中文** · [English](README.md)
+<p align="center">
+  <a href="https://github.com/yiheng8023/meta-guidance/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/yiheng8023/meta-guidance/check.yml?branch=main&amp;label=CI&amp;logo=github" alt="文档检查状态"></a>
+  <a href="https://github.com/yiheng8023/meta-guidance/commits/main/"><img src="https://img.shields.io/github/last-commit/yiheng8023/meta-guidance?color=blue&amp;label=Last%20commit" alt="最近提交"></a>
+  <a href="https://github.com/yiheng8023/meta-guidance/stargazers"><img src="https://img.shields.io/github/stars/yiheng8023/meta-guidance?style=flat&amp;logo=github&amp;color=ffaa00" alt="GitHub Stars"></a>
+  <a href="https://github.com/yiheng8023/meta-guidance/network/members"><img src="https://img.shields.io/github/forks/yiheng8023/meta-guidance?style=flat&amp;logo=github&amp;color=grey" alt="GitHub Forks"></a>
+  <a href="guidance/"><img src="https://img.shields.io/badge/Editions-General%20%7C%20AI-586069" alt="通用版与 AI 版"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Docs-%E4%B8%AD%E6%96%87%20%7C%20English-3776AB" alt="简体中文和英文文档"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/yiheng8023/meta-guidance?color=green" alt="Apache-2.0 许可证"></a>
+</p>
 
-[![文档检查](https://github.com/yiheng8023/meta-guidance/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/yiheng8023/meta-guidance/actions/workflows/check.yml)
-[![Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-276749)](LICENSE)
-[![自愿赞助](https://img.shields.io/badge/Sponsor-PayPal-145DA0)](https://www.paypal.com/ncp/payment/LNTF8KXGJXMZY)
+<p align="center">
+  <a href="README.zh-CN.md">简体中文</a> | <a href="README.md">English</a>
+</p>
+
+**小事轻处理，大事深处理。**
 
 面对复杂系统，怎样判断一个改动是否真的有用？如果它让一个环节更快，却让另一个人承担了更多返工，原先的判断还成立吗？
 
-元指导帮助个人、团队和 AI 协作者看清目标、权衡影响，并用实际结果修正判断。日常小事可以直接处理。影响越大、越难撤回，越值得提前弄清边界和验证方法。
+元指导帮助个人、团队和 AI 协作者看清目标、权衡影响，并用实际结果修正判断。影响越大、越难撤回，越值得提前弄清边界和验证方法。
 
 ## 选择版本
 
@@ -41,10 +51,52 @@ AI 版只提供判断指引。任务权限由用户和所用系统决定，事�
 
 [较早的 AI 草稿](https://github.com/yiheng8023/meta-guidance/blob/036361ff7d1ce88d0ffa7a3806d50347a66b6846/guidance/ai-prompt.zh-CN.md)保留在首次提交中，供历史比对。
 
-## 参与和支持
+## 社区
 
-有一个原则失效的实际场景，或发现译文改变了判断？欢迎[提交问题](https://github.com/yiheng8023/meta-guidance/issues/new)或参阅[贡献指南](CONTRIBUTING.zh-CN.md)。公开前请隐去私人信息。
+[贡献指南](CONTRIBUTING.zh-CN.md) · [问题与建议](https://github.com/yiheng8023/meta-guidance/issues) · [如何求助](SUPPORT.zh-CN.md)
 
-本项目按 [Apache License 2.0](LICENSE) 开源，署名信息见 [NOTICE](NOTICE)。
+### 贡献者
 
-欢迎通过 [PayPal](https://www.paypal.com/ncp/payment/LNTF8KXGJXMZY)、[微信支付](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/docs/assets/sponsoring/wechat-pay.png)或[支付宝](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/docs/assets/sponsoring/alipay.png)自愿支持维护。付款前请核对收款方。赞助不影响审查顺序、内容取舍或项目决策。
+感谢每一位提出反例、分享实践结果、校对译文、参与评审和维护项目的贡献者。
+
+<p align="center">
+  <a href="https://github.com/yiheng8023/meta-guidance/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=yiheng8023/meta-guidance" alt="元指导贡献者">
+  </a>
+</p>
+
+### Star 增长趋势
+
+<p align="center">
+  <a href="https://www.repostars.dev/?repos=yiheng8023/meta-guidance">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.repostars.dev/api/embed?repo=yiheng8023/meta-guidance&amp;theme=dark">
+      <img src="https://www.repostars.dev/api/embed?repo=yiheng8023/meta-guidance&amp;theme=light" alt="元指导仓库的 GitHub Star 历史趋势" width="800">
+    </picture>
+  </a>
+</p>
+
+## 自愿赞助与支持
+
+赞助完全自愿。它不会改变评审顺序、内容取舍或项目决策，也不附带服务承诺。
+
+如果元指导对你有帮助，欢迎通过仓库所有者的[公开 PayPal 页面](https://www.paypal.com/ncp/payment/LNTF8KXGJXMZY)或下方收款码支持维护。
+
+<table>
+  <tr>
+    <th width="300">微信支付（人民币）</th>
+    <th width="300">支付宝（人民币）</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="300"><a href="docs/assets/sponsoring/wechat-pay.png"><img src="docs/assets/sponsoring/wechat-pay.png" alt="微信支付自愿赞助收款码" width="260"></a></td>
+    <td align="center" valign="middle" width="300"><a href="docs/assets/sponsoring/alipay.png"><img src="docs/assets/sponsoring/alipay.png" alt="支付宝自愿赞助收款码" width="260"></a></td>
+  </tr>
+</table>
+
+付款前请核对收款方。详见[赞助说明](SPONSORING.zh-CN.md)。
+
+## 许可与支持
+
+本项目由 [yiheng8023](https://github.com/yiheng8023) 维护，按 [Apache License 2.0](LICENSE) 开源，署名信息见 [NOTICE](NOTICE)。使用元指导时，请结合实际情境核实事实，保留必要的专业判断。
+
+社区会尽力提供帮助。[如何求助](SUPPORT.zh-CN.md)

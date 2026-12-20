@@ -9,7 +9,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {"en": "", "zh-CN": ".zh-CN"}
-EDITIONS = ("general", "ai-prompt")
+AI = {"en": "guidance/ai/meta-guidance.md", "zh-CN": "guidance/ai/meta-guidance.zh-CN.md"}
 
 
 def check(files):
@@ -35,13 +35,14 @@ def check(files):
         readme = f"README{suffix}.md"
         contributing = f"CONTRIBUTING{suffix}.md"
         other = next(s for s in LANGUAGES.values() if s != suffix)
-        texts = {f"guidance/{edition}.{language}.md" for edition in EDITIONS}
+        texts = {f"guidance/general.{language}.md", AI[language]}
         for path in sorted({readme, contributing} | texts):
             if path not in files:
                 errors.append(f"Missing document {path}")
         required = {
             readme: texts | {f"README{other}.md", contributing, "LICENSE"},
             contributing: {f"CONTRIBUTING{other}.md", readme},
+            AI[language]: set(AI.values()) - {AI[language]},
         }
         for page, targets in required.items():
             for target in sorted(targets - links.get(page, set())):

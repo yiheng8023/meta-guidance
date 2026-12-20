@@ -14,6 +14,8 @@ Replace private conversations, confidential data and personal details with examp
 
 ## Submit a change
 
+For the AI edition, edit the [English original](guidance/ai/meta-guidance.md) and its [Chinese translation](guidance/ai/meta-guidance.zh-CN.md) together when meaning changes. Translation fixes can stand on their own. Discuss upstream changes here before updating a downstream copy.
+
 1. Branch from `main`. Find the relevant edition in [guidance](guidance/). Preserve filenames, encoding and line endings.
 2. Compare the English and Chinese texts for that edition. If a principle changes, check whether the other edition is affected. Explain any wording that intentionally differs by audience.
 3. Run `python -B scripts/check_docs.py` from the repository root. It checks document pairs, entry points and local links. Review meaning against the text and examples separately.

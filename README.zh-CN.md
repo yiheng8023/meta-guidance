@@ -15,7 +15,7 @@
 | 我想做什么 | 中文 | English |
 | --- | --- | --- |
 | 研究一个系统、权衡方案或复盘决策 | [通用版](guidance/general.zh-CN.md) | [General edition](guidance/general.en.md) |
-| 把判断原则交给 AI，用于一项具体任务 | [AI 协作与机器原生编译版](guidance/ai-prompt.zh-CN.md) | [AI collaboration edition](guidance/ai-prompt.en.md) |
+| 把判断原则交给 AI，用于一项具体任务 | [AI 协作与机器原生编译版](guidance/ai/meta-guidance.zh-CN.md) | [AI collaboration edition](guidance/ai/meta-guidance.md) |
 
 通用版从人的长期价值出发。AI 版用“主体”涵盖参与决策、采取行动或承受影响的各方，把人的安全、尊严、信任和长期价值放在首位。
 
@@ -37,7 +37,9 @@ AI 版只提供判断指引。任务权限由用户和所用系统决定，事�
 
 [本仓库](https://github.com/yiheng8023/meta-guidance)的 [`main` 分支正文](guidance/)是元指导体系的唯一维护来源。修订先在这里提出，通用版和 AI 版分别配对维护中英文。引用或集成时，请记录文件路径与完整提交号，方便日后复核原文。
 
-[YIYUAN Accord 3.3.21 中的 AI 版](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/product/skill-sources/meta-guidance.zh-CN.md)记录了当时产品采用的措辞和翻译关系。下游项目按各自版本验证和更新，已发布的副本保留原样。
+**AI 版以[英文原文](guidance/ai/meta-guidance.md)为准，[中文译文](guidance/ai/meta-guidance.zh-CN.md)同步维护。** 本仓库接收的这一对文件与 [YIYUAN Accord 3.3.21 的对应版本](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/product/skill-sources/meta-guidance.zh-CN.md)逐字节一致。后续修订先在这里完成，下游项目核对具体提交后再采用。
+
+[较早的 AI 草稿](https://github.com/yiheng8023/meta-guidance/blob/036361ff7d1ce88d0ffa7a3806d50347a66b6846/guidance/ai-prompt.zh-CN.md)保留在首次提交中，供历史比对。
 
 ## 参与和支持
 

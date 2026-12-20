@@ -15,7 +15,7 @@ Meta-Guidance helps people, teams and AI collaborators judge tradeoffs in comple
 | What you want to do | English | 简体中文 |
 | --- | --- | --- |
 | Understand a system, compare options or review a decision | [General edition](guidance/general.en.md) | [通用版](guidance/general.zh-CN.md) |
-| Give an AI collaborator guidance for a specific task | [AI Collaboration and Machine-Native Compilation](guidance/ai-prompt.en.md) | [AI 协作与机器原生编译版](guidance/ai-prompt.zh-CN.md) |
+| Give an AI collaborator guidance for a specific task | [AI Collaboration and Machine-Native Compilation](guidance/ai/meta-guidance.md) | [AI 协作与机器原生编译版](guidance/ai/meta-guidance.zh-CN.md) |
 
 The general edition starts with people's long-term interests. The AI edition uses *subject* for anyone or anything that participates in a decision, acts or experiences its effects. Human safety, dignity, trust and long-term well-being remain the priorities.
 
@@ -37,7 +37,9 @@ The AI edition guides judgment. The user and the host determine permissions. Ver
 
 The [guidance files on `main`](guidance/) in [this repository](https://github.com/yiheng8023/meta-guidance) are the single source of truth for the framework. Propose revisions here first. Each edition has a corresponding English and Chinese text. For a reproducible citation or integration, record the file path and full commit ID.
 
-[The AI edition in YIYUAN Accord 3.3.21](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/product/skill-sources/meta-guidance.md) preserves that product's wording and translation policy at the time. Downstream projects verify and adopt revisions on their own schedule. Published copies retain their original wording.
+The AI edition follows the [English original](guidance/ai/meta-guidance.md). Its [Chinese translation](guidance/ai/meta-guidance.zh-CN.md) is maintained alongside it. The initial English source and its translation match the files distributed with [YIYUAN Accord 3.3.21](https://github.com/yiheng8023/YIYUAN-Accord/blob/4f00719b50ca70a4d4f1206ae61c7350b271893f/product/skill-sources/meta-guidance.md). Future revisions start here. Downstream projects verify and adopt a specific revision.
+
+The [earlier AI draft](https://github.com/yiheng8023/meta-guidance/blob/036361ff7d1ce88d0ffa7a3806d50347a66b6846/guidance/ai-prompt.en.md) is preserved in the first commit for historical comparison.
 
 ## Contribute and support
 

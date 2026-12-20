@@ -1,0 +1,20 @@
+# Local files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
+
+# Drafts, temporary builds and local checks
+/drafts/
+/.tmp/
+__pycache__/
+*.py[cod]
+
+# Local environment
+.env
+.env.*
+!.env.example
+.venv/
